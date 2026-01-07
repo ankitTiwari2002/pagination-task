@@ -1,0 +1,29 @@
+.App {
+  font-family: sans-serif;
+  text-align: center;
+}
+.product-card {
+  display: flex;
+  width: 210px;
+  flex-wrap: wrap;
+  border: 1px solid black;
+  padding: 5px;
+  margin: 5px;
+}
+.product-img {
+  width: 150px;
+  height: 150px;
+}
+.product-container {
+  display: flex;
+  flex-wrap: wrap;
+}
+.page-number {
+  padding: 4px;
+  margin: 2px;
+  border: 1px solid black;
+  cursor: pointer;
+}
+.pagination-container {
+  padding: 10px;
+}
